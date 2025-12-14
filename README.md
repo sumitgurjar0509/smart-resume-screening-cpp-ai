@@ -1,4 +1,8 @@
 🚀 Smart Resume Screening & Skill Gap Analyzer
+![C++](https://img.shields.io/badge/C++-17-blue)
+![AI](https://img.shields.io/badge/AI-NLP-green)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
 
 (C++ | AI | NLP | TF-IDF)
 
