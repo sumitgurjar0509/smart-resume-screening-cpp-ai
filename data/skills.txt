@@ -1,0 +1,6 @@
+c++:core
+machine learning:core
+data structures:core
+sql:core
+system design:optional
+computer vision:optional

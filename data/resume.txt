@@ -1,0 +1,2 @@
+I have experience in C++, data structures, machine learning,
+and basic computer vision. I have worked on AI projects using C++.
